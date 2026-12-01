@@ -1,0 +1,1 @@
+{"description":"Verdant Acres — Plant, Water, Harvest & Sell Garden Sim (make.fun bounty entry)","name":"best-gardening-game","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module"}
